@@ -3,7 +3,7 @@ package com.matan.mystore.ui.category
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
-import com.matan.mystore.data.repository.FakeCategoryRepository
+import com.matan.mystore.data.repository.test.FakeCategoryRepository
 import com.matan.mystore.domain.model.Category
 import com.matan.mystore.domain.repository.CategoryRepository
 import kotlinx.coroutines.flow.MutableStateFlow

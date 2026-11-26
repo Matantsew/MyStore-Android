@@ -8,7 +8,7 @@ import androidx.compose.ui.platform.ComposeView
 import androidx.compose.ui.platform.ViewCompositionStrategy
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.viewModels
-import com.matan.mystore.data.repository.FakeProductRepository
+import com.matan.mystore.data.repository.test.FakeProductRepository
 import com.matan.mystore.domain.model.Product
 import com.matan.mystore.domain.repository.ProductRepository
 import com.matan.mystore.ui.theme.MyStoreTheme

@@ -49,7 +49,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.matan.mystore.data.repository.FakeProductRepository
+import com.matan.mystore.data.repository.test.FakeProductRepository
 import com.matan.mystore.domain.model.Product
 import com.matan.mystore.ui.theme.MyStoreTheme
 import java.util.Locale

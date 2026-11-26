@@ -50,7 +50,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.matan.mystore.data.repository.FakeCategoryRepository
+import com.matan.mystore.data.repository.test.FakeCategoryRepository
 import com.matan.mystore.domain.model.Category
 import com.matan.mystore.ui.theme.MyStoreTheme
 

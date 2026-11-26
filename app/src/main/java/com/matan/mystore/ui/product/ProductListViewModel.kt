@@ -3,7 +3,7 @@ package com.matan.mystore.ui.product
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
-import com.matan.mystore.data.repository.FakeProductRepository
+import com.matan.mystore.data.repository.test.FakeProductRepository
 import com.matan.mystore.domain.model.Product
 import com.matan.mystore.domain.repository.ProductRepository
 import kotlinx.coroutines.flow.MutableStateFlow

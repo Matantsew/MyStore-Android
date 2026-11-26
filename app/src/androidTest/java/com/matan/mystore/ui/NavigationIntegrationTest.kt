@@ -1,8 +1,8 @@
 package com.matan.mystore.ui
 
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.matan.mystore.data.repository.FakeCategoryRepository
-import com.matan.mystore.data.repository.FakeProductRepository
+import com.matan.mystore.data.repository.test.FakeCategoryRepository
+import com.matan.mystore.data.repository.test.FakeProductRepository
 import com.matan.mystore.domain.model.Category
 import com.matan.mystore.ui.category.CategoryListFragment
 import com.matan.mystore.ui.product.ProductListFragment

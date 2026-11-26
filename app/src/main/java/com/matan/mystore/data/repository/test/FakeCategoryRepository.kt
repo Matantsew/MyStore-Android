@@ -1,4 +1,4 @@
-package com.matan.mystore.data.repository
+package com.matan.mystore.data.repository.test
 
 import com.matan.mystore.domain.model.Category
 import com.matan.mystore.domain.repository.CategoryRepository
