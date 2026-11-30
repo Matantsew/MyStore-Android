@@ -3,6 +3,7 @@ package com.matan.mystore.ui.category
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
+import com.matan.mystore.data.repository.CategoryRepositoryImpl
 import com.matan.mystore.data.repository.test.FakeCategoryRepository
 import com.matan.mystore.domain.model.Category
 import com.matan.mystore.domain.repository.CategoryRepository
@@ -19,7 +20,7 @@ sealed interface CategoryUiState {
 }
 
 class CategoryListViewModel(
-    private val categoryRepository: CategoryRepository = FakeCategoryRepository()
+    private val categoryRepository: CategoryRepository = CategoryRepositoryImpl()
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow<CategoryUiState>(CategoryUiState.Loading)
@@ -43,7 +44,7 @@ class CategoryListViewModel(
     }
 
     class Factory(
-        private val categoryRepository: CategoryRepository = FakeCategoryRepository()
+        private val categoryRepository: CategoryRepository = CategoryRepositoryImpl()
     ) : ViewModelProvider.Factory {
         @Suppress("UNCHECKED_CAST")
         override fun <T : ViewModel> create(modelClass: Class<T>): T {

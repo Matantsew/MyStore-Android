@@ -50,8 +50,8 @@ class FakeProductRepository : ProductRepository {
                 categoryId = 1,
                 name = "Wireless Noise-Canceling Headphones",
                 description = "High-fidelity audio with active noise cancellation and up to 30 hours of battery life.",
-                price = 199.99,
-                originalPrice = 249.99,
+                price = "199.99".toBigDecimal(),
+                originalPrice = "249.99".toBigDecimal(),
                 rating = 4.8,
                 reviewCount = 128,
                 tags = listOf("audio", "wireless", "headphones", "featured")
@@ -61,7 +61,7 @@ class FakeProductRepository : ProductRepository {
                 categoryId = 1,
                 name = "Smart Fitness Watch",
                 description = "Tracks heart rate, sleep quality, daily steps, and workout sessions with built-in GPS.",
-                price = 149.50,
+                price = "149.50".toBigDecimal(),
                 rating = 4.6,
                 reviewCount = 94,
                 tags = listOf("wearable", "fitness", "smartwatch")
@@ -71,8 +71,8 @@ class FakeProductRepository : ProductRepository {
                 categoryId = 1,
                 name = "Ultra-Thin Portable Charger 20000mAh",
                 description = "Fast charging power bank with dual USB ports and Type-C power delivery.",
-                price = 39.99,
-                originalPrice = 49.99,
+                price = "39.99".toBigDecimal(),
+                originalPrice = "49.99".toBigDecimal(),
                 rating = 4.4,
                 reviewCount = 67,
                 tags = listOf("accessories", "charger", "powerbank")
@@ -82,7 +82,7 @@ class FakeProductRepository : ProductRepository {
                 categoryId = 2,
                 name = "Organic Cotton Classic T-Shirt",
                 description = "Soft, breathable premium organic cotton crewneck t-shirt available in multiple colors.",
-                price = 24.99,
+                price = "24.99".toBigDecimal(),
                 rating = 4.5,
                 reviewCount = 52,
                 tags = listOf("apparel", "tshirt", "cotton")
@@ -92,8 +92,8 @@ class FakeProductRepository : ProductRepository {
                 categoryId = 2,
                 name = "Lightweight Running Sneakers",
                 description = "Cushioned, ergonomic running shoes designed for maximum comfort and responsiveness.",
-                price = 89.95,
-                originalPrice = 110.00,
+                price = "89.95".toBigDecimal(),
+                originalPrice = "110.00".toBigDecimal(),
                 rating = 4.7,
                 reviewCount = 210,
                 tags = listOf("footwear", "shoes", "running")
@@ -103,8 +103,8 @@ class FakeProductRepository : ProductRepository {
                 categoryId = 3,
                 name = "Automatic Espresso & Coffee Machine",
                 description = "Brew barista-quality espresso, cappuccino, and latte with one-touch controls.",
-                price = 299.00,
-                originalPrice = 349.99,
+                price = "299.00".toBigDecimal(),
+                originalPrice = "349.99".toBigDecimal(),
                 rating = 4.9,
                 reviewCount = 85,
                 tags = listOf("appliance", "coffee", "kitchen")
@@ -114,7 +114,7 @@ class FakeProductRepository : ProductRepository {
                 categoryId = 3,
                 name = "Ergonomic Desk Chair",
                 description = "Mesh back office chair with adjustable lumbar support and height control.",
-                price = 175.00,
+                price = "175.00".toBigDecimal(),
                 rating = 4.3,
                 reviewCount = 41,
                 tags = listOf("furniture", "office", "chair")
@@ -124,7 +124,7 @@ class FakeProductRepository : ProductRepository {
                 categoryId = 4,
                 name = "Hydrating Facial Serum with Hyaluronic Acid",
                 description = "Nourishing daily skin serum for intense hydration and youthful glow.",
-                price = 28.50,
+                price = "28.50".toBigDecimal(),
                 rating = 4.6,
                 reviewCount = 76,
                 tags = listOf("skincare", "serum", "beauty")
@@ -134,7 +134,7 @@ class FakeProductRepository : ProductRepository {
                 categoryId = 5,
                 name = "Non-Slip Yoga Mat with Carrying Strap",
                 description = "Eco-friendly 6mm extra thick yoga mat providing superior cushioning and grip.",
-                price = 32.00,
+                price = "32.00".toBigDecimal(),
                 rating = 4.8,
                 reviewCount = 115,
                 tags = listOf("fitness", "yoga", "mat")
@@ -144,7 +144,7 @@ class FakeProductRepository : ProductRepository {
                 categoryId = 6,
                 name = "Modern Android Architecture Guide",
                 description = "Comprehensive guide to building scalable, maintainable Android apps with Jetpack Compose.",
-                price = 45.00,
+                price = "45.00".toBigDecimal(),
                 rating = 4.9,
                 reviewCount = 38,
                 tags = listOf("books", "android", "programming")

@@ -8,13 +8,14 @@ import androidx.compose.ui.platform.ComposeView
 import androidx.compose.ui.platform.ViewCompositionStrategy
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.viewModels
+import com.matan.mystore.data.repository.CategoryRepositoryImpl
 import com.matan.mystore.data.repository.test.FakeCategoryRepository
 import com.matan.mystore.domain.model.Category
 import com.matan.mystore.domain.repository.CategoryRepository
 import com.matan.mystore.ui.theme.MyStoreTheme
 
 class CategoryListFragment(
-    private val categoryRepository: CategoryRepository = FakeCategoryRepository(),
+    private val categoryRepository: CategoryRepository = CategoryRepositoryImpl(),
 ) : Fragment() {
 
     private val viewModel: CategoryListViewModel by viewModels {

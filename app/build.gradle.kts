@@ -11,6 +11,12 @@ android {
         version = release(37)
     }
 
+    testOptions {
+        unitTests {
+            isReturnDefaultValues = true
+        }
+    }
+
     defaultConfig {
         applicationId = "com.matan.mystore"
         minSdk = 28

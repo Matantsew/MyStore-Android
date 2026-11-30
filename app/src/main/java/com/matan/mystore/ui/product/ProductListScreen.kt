@@ -52,6 +52,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.matan.mystore.data.repository.test.FakeProductRepository
 import com.matan.mystore.domain.model.Product
 import com.matan.mystore.ui.theme.MyStoreTheme
+import java.math.BigDecimal
 import java.util.Locale
 
 @Composable
@@ -303,7 +304,10 @@ fun ProductCard(
                 }
 
                 if (product.originalPrice != null && product.originalPrice > product.price) {
-                    val discountPercent = (((product.originalPrice - product.price) / product.originalPrice) * 100).toInt()
+                    val discountPercent = if(product.price != null && product.originalPrice != null) {
+                        (((product.originalPrice - product.price) / product.originalPrice) * BigDecimal("100.0"))
+                    } else 0
+
                     Surface(
                         shape = RoundedCornerShape(8.dp),
                         color = MaterialTheme.colorScheme.errorContainer

@@ -4,7 +4,9 @@ import androidx.room.Entity
 import androidx.room.ForeignKey
 import androidx.room.Index
 import androidx.room.PrimaryKey
+import kotlinx.serialization.Contextual
 import kotlinx.serialization.Serializable
+import java.math.BigDecimal
 
 @Entity(
     foreignKeys = [
@@ -23,8 +25,10 @@ data class Product(
     val categoryId: Int,
     val name: String,
     val description: String,
-    val price: Double,
-    val originalPrice: Double? = null,
+    @Contextual
+    val price: BigDecimal? = null,
+    @Contextual
+    val originalPrice: BigDecimal? = null,
     val rating: Double = 0.0,
     val reviewCount: Int = 0,
     val imageUrl: String? = null,
