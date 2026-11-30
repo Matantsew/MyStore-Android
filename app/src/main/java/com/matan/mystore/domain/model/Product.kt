@@ -21,8 +21,8 @@ import java.math.BigDecimal
 @Serializable
 data class Product(
     @PrimaryKey
-    val id: Int,
-    val categoryId: Int,
+    val id: Long,
+    val categoryId: Long,
     val name: String,
     val description: String,
     @Contextual

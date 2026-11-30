@@ -15,11 +15,11 @@ class ProductRepositoryImpl(
         emit(storeApi.getProducts())
     }
 
-    override fun getProductsByCategory(categoryId: Int): Flow<List<Product>> = flow {
+    override fun getProductsByCategory(categoryId: Long): Flow<List<Product>> = flow {
         emit(storeApi.getProductsByCategory(categoryId))
     }
 
-    override suspend fun getProductById(productId: Int): Product? {
+    override suspend fun getProductById(productId: Long): Product? {
         val response = storeApi.getProductById(productId)
         return when {
             response.isSuccessful -> response.body()

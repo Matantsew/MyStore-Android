@@ -14,16 +14,16 @@ interface StoreApi {
     @GET("categories/{categoryId}")
     suspend fun getCategoryById(@Path("categoryId") categoryId: Int): Response<Category>
 
-    @GET("products")
+    @GET("getAllProducts")
     suspend fun getProducts(): List<Product>
 
-    @GET("products")
+    @GET("getProductsByCategory/{categoryId}")
     suspend fun getProductsByCategory(
-        @Query("categoryId") categoryId: Int
+        @Query("categoryId") categoryId: Long
     ): List<Product>
 
     @GET("products/{productId}")
-    suspend fun getProductById(@Path("productId") productId: Int): Response<Product>
+    suspend fun getProductById(@Path("productId") productId: Long): Response<Product>
 
     @GET("products/search")
     suspend fun searchProducts(@Query("query") query: String): List<Product>

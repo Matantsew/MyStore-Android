@@ -8,13 +8,13 @@ import androidx.compose.ui.platform.ComposeView
 import androidx.compose.ui.platform.ViewCompositionStrategy
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.viewModels
-import com.matan.mystore.data.repository.test.FakeProductRepository
+import com.matan.mystore.data.repository.ProductRepositoryImpl
 import com.matan.mystore.domain.model.Product
 import com.matan.mystore.domain.repository.ProductRepository
 import com.matan.mystore.ui.theme.MyStoreTheme
 
 class ProductListFragment(
-    private val productRepository: ProductRepository = FakeProductRepository(),
+    private val productRepository: ProductRepository = ProductRepositoryImpl(),
 ) : Fragment() {
 
     companion object {
@@ -24,7 +24,7 @@ class ProductListFragment(
         fun newInstance(
             categoryId: Int,
             categoryName: String? = null,
-            productRepository: ProductRepository = FakeProductRepository(),
+            productRepository: ProductRepository = ProductRepositoryImpl(),
         ): ProductListFragment {
             return ProductListFragment(productRepository).apply {
                 arguments = Bundle().apply {
@@ -35,8 +35,8 @@ class ProductListFragment(
         }
     }
 
-    private val categoryId: Int? by lazy {
-        arguments?.getInt(ARG_CATEGORY_ID)
+    private val categoryId: Long? by lazy {
+        arguments?.getLong(ARG_CATEGORY_ID)
     }
 
     private val categoryName: String? by lazy {

@@ -11,13 +11,13 @@ class FakeProductRepository : ProductRepository {
 
     override fun getProducts(): Flow<List<Product>> = products
 
-    override fun getProductsByCategory(categoryId: Int): Flow<List<Product>> {
+    override fun getProductsByCategory(categoryId: Long): Flow<List<Product>> {
         return products.map { productList ->
             productList.filter { it.categoryId == categoryId }
         }
     }
 
-    override suspend fun getProductById(productId: Int): Product? {
+    override suspend fun getProductById(productId: Long): Product? {
         return products.value.find { it.id == productId }
     }
 
