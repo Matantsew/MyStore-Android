@@ -324,7 +324,7 @@ fun ProductCard(
             }
 
             // Tags
-            if (product.tags.isNotEmpty()) {
+            if (!product.tags.isNullOrEmpty()) {
                 Spacer(modifier = Modifier.height(12.dp))
                 FlowRow(
                     horizontalArrangement = Arrangement.spacedBy(6.dp),

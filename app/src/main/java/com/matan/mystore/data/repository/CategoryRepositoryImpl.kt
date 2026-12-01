@@ -15,7 +15,7 @@ class CategoryRepositoryImpl(
         emit(storeApi.getCategories())
     }
 
-    override suspend fun getCategoryById(categoryId: Int): Category? {
+    override suspend fun getCategoryById(categoryId: Long): Category? {
         val response = storeApi.getCategoryById(categoryId)
         return when {
             response.isSuccessful -> response.body()

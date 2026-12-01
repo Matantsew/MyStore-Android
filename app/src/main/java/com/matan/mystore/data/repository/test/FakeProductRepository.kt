@@ -29,7 +29,7 @@ class FakeProductRepository : ProductRepository {
                 productList.filter { product ->
                     product.name.contains(query, ignoreCase = true) ||
                             product.description.contains(query, ignoreCase = true) ||
-                            product.tags.any { it.contains(query, ignoreCase = true) }
+                            product.tags?.any { it.contains(query, ignoreCase = true) } == true
                 }
             }
         }

@@ -5,5 +5,5 @@ import kotlinx.coroutines.flow.Flow
 
 interface CategoryRepository {
     fun getCategories(): Flow<List<Category>>
-    suspend fun getCategoryById(categoryId: Int): Category?
+    suspend fun getCategoryById(categoryId: Long): Category?
 }

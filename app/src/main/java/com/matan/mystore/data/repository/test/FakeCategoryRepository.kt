@@ -10,49 +10,49 @@ class FakeCategoryRepository : CategoryRepository {
 
     override fun getCategories(): Flow<List<Category>> = categories
 
-    override suspend fun getCategoryById(categoryId: Int): Category? {
+    override suspend fun getCategoryById(categoryId: Long): Category? {
         return categories.value.find { it.id == categoryId }
     }
 
     companion object {
         val sampleCategories = listOf(
             Category(
-                id = 1,
+                id = 1L,
                 name = "Electronics",
                 description = "Gadgets, audio gear, and smart devices",
                 iconName = "devices",
                 itemCount = 24
             ),
             Category(
-                id = 2,
+                id = 2L,
                 name = "Fashion & Apparel",
                 description = "Stylish clothing, footwear, and accessories",
                 iconName = "checkroom",
                 itemCount = 42
             ),
             Category(
-                id = 3,
+                id = 3L,
                 name = "Home & Kitchen",
                 description = "Furniture, cookware, and home appliances",
                 iconName = "home",
                 itemCount = 18
             ),
             Category(
-                id = 4,
+                id = 4L,
                 name = "Beauty & Personal Care",
                 description = "Skincare, cosmetics, and wellness items",
                 iconName = "face",
                 itemCount = 30
             ),
             Category(
-                id = 5,
+                id = 5L,
                 name = "Sports & Outdoors",
                 description = "Fitness equipment, sportswear, and outdoor gear",
                 iconName = "fitness_center",
                 itemCount = 15
             ),
             Category(
-                id = 6,
+                id = 6L,
                 name = "Books & Stationery",
                 description = "Bestsellers, notebooks, and office supplies",
                 iconName = "menu_book",

@@ -33,5 +33,5 @@ data class Product(
     val reviewCount: Int = 0,
     val imageUrl: String? = null,
     val isAvailable: Boolean = true,
-    val tags: List<String> = emptyList()
+    val tags: List<String>? = emptyList()
 )

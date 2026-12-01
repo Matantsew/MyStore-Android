@@ -22,13 +22,13 @@ class ProductListFragment(
         const val ARG_CATEGORY_NAME = "category_name"
 
         fun newInstance(
-            categoryId: Int,
+            categoryId: Long,
             categoryName: String? = null,
             productRepository: ProductRepository = ProductRepositoryImpl(),
         ): ProductListFragment {
             return ProductListFragment(productRepository).apply {
                 arguments = Bundle().apply {
-                    putInt(ARG_CATEGORY_ID, categoryId)
+                    putLong(ARG_CATEGORY_ID, categoryId)
                     putString(ARG_CATEGORY_NAME, categoryName)
                 }
             }
